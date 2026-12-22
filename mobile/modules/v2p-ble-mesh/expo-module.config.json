@@ -1,0 +1,6 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["expo.modules.v2pblemesh.V2pBleMeshModule"]
+  }
+}

@@ -1,0 +1,50 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+
+# Node & Expo
+node_modules/
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+mobile/.kotlin/
+mobile/.metro-health-check*
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment overrides (keep non-secret EXPO_PUBLIC_* defaults in mobile/.env & .env.example)
+.env*.local
+mobile/.env*.local
+
+# Generated native build folders & Android binaries / keystores
+mobile/ios/
+mobile/android/
+mobile/modules/*/android/build/
+mobile/modules/*/android/.gradle/
+mobile/modules/*/android/.cxx/
+.gradle/
+*.class
+*.jar
+*.aar
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Generated agent local skill folders
+mobile/.agents/
+mobile/.claude/
