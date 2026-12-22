@@ -1,8 +1,8 @@
-# RoadSafe Mesh — Offline V2P Road Safety & DTN SOS System
+# RoadPulse — Offline BLE 5.0 V2P Safety Mesh & DTN SOS
 
 > **Theme Alignment:** Protecting Two-Wheeler Riders and Pedestrians in low-visibility / zero-connectivity environments, with an offline Delay-Tolerant SOS relay bridge for post-crash emergency response.
 
-**RoadSafe Mesh** is an offline, peer-to-peer **Vehicle-to-Pedestrian (V2P)** proximity radar and **Delay-Tolerant Networking (DTN)** crash SOS mobile system built with **React Native (Expo SDK 58)** and a custom **Kotlin Android BLE 5.0 native module** (`v2p-ble-mesh`).
+**RoadPulse** (app name: **RoadSafe Mesh**) is an offline, peer-to-peer **Vehicle-to-Pedestrian (V2P)** proximity radar and **Delay-Tolerant Networking (DTN)** crash SOS mobile system built with **React Native (Expo SDK 58)** and a custom **Kotlin Android BLE 5.0 native module** (`v2p-ble-mesh`).
 
 Unlike cloud-dependent safety apps, RoadSafe Mesh operates with **zero internet and zero pairing** by broadcasting compact binary packets connectionlessly over **BLE 5.0 `LE Coded PHY (S=8)`** alongside a **`Legacy 1M PHY`** fallback. It is tuned for real-world Indian road conditions—including winter fog and parked/crawling two-wheelers via `.env`-configurable speed thresholds down to **`0 km/h`**.
 
@@ -147,7 +147,9 @@ cp .env.example .env
 # Edit EXPO_PUBLIC_* thresholds in mobile/.env as needed
 ```
 
-### 3. Build & Install on Android
+### 3. Install Prebuilt APK or Build From Source
+
+- **Prebuilt Signed Android APK:** Download `app-release.apk` from [GitHub Releases (`v1.0.0`)](https://github.com/Sayan-CtrlZ/RoadPulse/releases/tag/v1.0.0).
 
 For development builds with a connected device:
 
