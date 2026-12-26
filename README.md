@@ -202,10 +202,9 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 
 | Member | Role | What They Built |
 | :--- | :--- | :--- |
-| **Akshita Garg** | Team Leader · Research & Documentation Lead | Project leadership, MoRTH 2024 evidence & research, 8-point idea submission, demo video script/production, pitch deck & README restructuring |
+| **Akshita Garg** | Team Leader · Research & Documentation Lead | Complete project ideation, MoRTH 2024 research & evidence, idea submission, demo video script/production, pitch deck, README |
 | **Sayan Shil** | Android Development Lead | React Native / Expo app, custom Kotlin BLE 5.0 native module (`v2p-ble-mesh`), dual-PHY advertising/scanning, threat engine, packet codec & SQLite DTN store |
 | **Uttkarsh Patel** | Testing Lead | Offline 2-phone hardware verification, edge-case testing (indoor RSSI fallback, foreground service stability) & QA validation |
-
 ---
 
 ## Documentation Index
