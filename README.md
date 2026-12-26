@@ -1,4 +1,4 @@
-# RoadPulse — Offline BLE 5.0 V2P Safety Mesh & DTN SOS
+# RoadPulse (App: RoadSafe Mesh) — Offline BLE 5.0 V2P Safety Mesh & DTN SOS
 
 > **Road Safety Innovation Challenge & Hackathon** · Proof of Concept (`mobile/`)  
 > Prebuilt Signed APK: [`v1.0.0` Release (`app-release.apk`)](https://github.com/Sayan-CtrlZ/RoadPulse/releases/tag/v1.0.0)
